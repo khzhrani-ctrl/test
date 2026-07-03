@@ -1,0 +1,229 @@
+:root {
+  --gold: #C9A227;
+  --bronze: #7A6A4F;
+  --green: #23543F;
+  --black: #0a0a0a;
+  --panel: #141414;
+  --border: #2a2a2a;
+  --text: #ece6d6;
+  --text-dim: #a39c86;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--text);
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.5;
+}
+
+.site-header {
+  text-align: center;
+  padding: 3rem 1.5rem 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.wordmark {
+  font-size: 2.75rem;
+  letter-spacing: 0.4em;
+  font-weight: 400;
+  color: var(--gold);
+}
+
+.tagline {
+  color: var(--text-dim);
+  letter-spacing: 0.05em;
+  margin-top: 0.5rem;
+}
+
+.builder {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 5rem;
+}
+
+.field-group {
+  margin-bottom: 2.5rem;
+}
+
+.field-group h2 {
+  font-size: 1.1rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text);
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.step {
+  color: var(--gold);
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+
+.option-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 1rem 0.75rem;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: center;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.option-card:hover {
+  border-color: var(--text-dim);
+}
+
+.option-card input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.option-card:has(input:checked) {
+  border-color: var(--gold);
+  background: #1c1a10;
+}
+
+.swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.swatch-gold { background: var(--gold); }
+.swatch-bronze { background: var(--bronze); }
+.swatch-green { background: var(--green); }
+
+.option-label {
+  font-size: 0.95rem;
+}
+
+.option-sub {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+.text-field {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.text-field-label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.03em;
+}
+
+.text-field input {
+  width: 100%;
+  padding: 0.75rem;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.text-field input:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 1rem;
+  background: var(--gold);
+  color: var(--black);
+  border: none;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #ddb739;
+}
+
+.result {
+  margin-top: 3rem;
+  padding: 1.75rem;
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  background: var(--panel);
+}
+
+.result h2 {
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin-top: 0;
+  color: var(--gold);
+}
+
+.prompt-output {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  background: var(--black);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1rem;
+  color: var(--text);
+}
+
+.result-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.secondary-btn {
+  padding: 0.65rem 1.25rem;
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.secondary-btn:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.hint {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  margin-bottom: 0;
+  margin-top: 1rem;
+}

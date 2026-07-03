@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ATHAR — Saudi Heritage Souvenir Builder</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wordmark">ATHAR</div>
+  <p class="tagline">Luxury Saudi Heritage Souvenir Artwork</p>
+</header>
+
+<main class="builder">
+  <form id="order-form" novalidate>
+
+    <section class="field-group">
+      <h2><span class="step">01</span> Finish</h2>
+      <div class="option-grid" data-name="finish" role="radiogroup" aria-label="Finish color">
+        <label class="option-card" data-value="gold">
+          <input type="radio" name="finish" value="gold" checked />
+          <span class="swatch swatch-gold"></span>
+          <span class="option-label">Gold</span>
+          <span class="option-sub">#C9A227</span>
+        </label>
+        <label class="option-card" data-value="antique bronze">
+          <input type="radio" name="finish" value="antique bronze" />
+          <span class="swatch swatch-bronze"></span>
+          <span class="option-label">Antique Bronze</span>
+          <span class="option-sub">#7A6A4F</span>
+        </label>
+        <label class="option-card" data-value="palm green">
+          <input type="radio" name="finish" value="palm green" />
+          <span class="swatch swatch-green"></span>
+          <span class="option-label">Palm Green</span>
+          <span class="option-sub">#23543F</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="field-group">
+      <h2><span class="step">02</span> Symbol</h2>
+      <div class="option-grid" data-name="symbol" role="radiogroup" aria-label="Centerpiece symbol">
+        <label class="option-card" data-value="the Kingdom Tower">
+          <input type="radio" name="symbol" value="the Kingdom Tower" checked />
+          <span class="option-label">Kingdom Tower</span>
+        </label>
+        <label class="option-card" data-value="the Diriyah arch">
+          <input type="radio" name="symbol" value="the Diriyah arch" />
+          <span class="option-label">Diriyah Arch</span>
+        </label>
+        <label class="option-card" data-value="the AlUla rock formations">
+          <input type="radio" name="symbol" value="the AlUla rock formations" />
+          <span class="option-label">AlUla Rock Formations</span>
+        </label>
+        <label class="option-card" data-value="Red Sea waves">
+          <input type="radio" name="symbol" value="Red Sea waves" />
+          <span class="option-label">Red Sea Waves</span>
+        </label>
+        <label class="option-card" data-value="a trophy">
+          <input type="radio" name="symbol" value="a trophy" />
+          <span class="option-label">Trophy</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="field-group">
+      <h2><span class="step">03</span> Format</h2>
+      <div class="option-grid" data-name="format" role="radiogroup" aria-label="Print format">
+        <label class="option-card" data-value="square portrait" data-print-type="framed art piece">
+          <input type="radio" name="format" value="square portrait" data-print-type="framed art piece" checked />
+          <span class="option-label">Square Portrait</span>
+          <span class="option-sub">Framed Art Piece</span>
+        </label>
+        <label class="option-card" data-value="vertical" data-print-type="metal plaque">
+          <input type="radio" name="format" value="vertical" data-print-type="metal plaque" />
+          <span class="option-label">Vertical</span>
+          <span class="option-sub">Metal Plaque</span>
+        </label>
+        <label class="option-card" data-value="landscape" data-print-type="canvas print">
+          <input type="radio" name="format" value="landscape" data-print-type="canvas print" />
+          <span class="option-label">Landscape</span>
+          <span class="option-sub">Canvas Print</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="field-group">
+      <h2><span class="step">04</span> Engraving</h2>
+      <label class="text-field">
+        <span class="text-field-label">Name or phrase to engrave</span>
+        <input type="text" id="engraving-text" maxlength="60" placeholder="e.g. Family Al-Otaibi, 2026" required />
+      </label>
+    </section>
+
+    <section class="field-group">
+      <h2><span class="step">05</span> Your Details</h2>
+      <label class="text-field">
+        <span class="text-field-label">Your name</span>
+        <input type="text" id="customer-name" placeholder="Full name" required />
+      </label>
+      <label class="text-field">
+        <span class="text-field-label">Your email</span>
+        <input type="email" id="customer-email" placeholder="you@example.com" required />
+      </label>
+    </section>
+
+    <button type="submit" class="submit-btn">Generate Order</button>
+  </form>
+
+  <section id="result" class="result" hidden>
+    <h2>Your ATHAR Prompt</h2>
+    <pre id="prompt-output" class="prompt-output"></pre>
+    <div class="result-actions">
+      <button type="button" id="copy-btn" class="secondary-btn">Copy Prompt</button>
+      <a id="email-btn" class="secondary-btn" href="#">Email My Order</a>
+    </div>
+    <p class="hint">Copy the prompt directly into Canva's AI design generator, or send it to us and we'll create it for you.</p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
